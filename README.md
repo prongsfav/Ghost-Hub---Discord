@@ -79,6 +79,12 @@ O ecossistema foi construído sobre uma Stack moderna e escalável:
 * **Network:** Node-Fetch
 
 ---
+### Install (Website)
+
+- Para utilizar todas as funções da Ghost Hub, acesse nosso site oficial:
+- 🌐 https://ghosthub.fun/
+
+> **Lá você encontrará recursos exclusivos, ferramentas avançadas e todas as funcionalidades disponíveis da plataforma de forma rápida, organizada e segura.**
 
 ## Créditos
 
